@@ -5264,6 +5264,22 @@
     "source": "ticketmaster"
   },
   {
+    "id": "ZG9rmIYnyZ1Avd",
+    "name": "JPEGMAFIA - ‘Experimental Rap’ Tour",
+    "type": "live_music",
+    "date": "2027-02-13",
+    "time": "21:00:00",
+    "venue": "Lime Milano",
+    "city": "Milano",
+    "lat": 0,
+    "lng": 0,
+    "url": "https://www.ticketmaster.it/biglietti/jpegmafia-experimental-rap-tour-milano-13-02-2027/event/n59zjq1lj9vs",
+    "image": "https://s1.ticketm.net/dam/a/0ad/2715f828-d867-417d-a621-9226eeed80ad_SOURCE",
+    "priceMin": null,
+    "priceMax": null,
+    "source": "ticketmaster"
+  },
+  {
     "id": "ZG9rmIYnyZFFFA",
     "name": "Cristina Donà",
     "type": "live_music",
@@ -5275,22 +5291,6 @@
     "lng": 9.109469,
     "url": "https://www.ticketmaster.it/biglietti/cristina-don-milano-13-02-2027/event/3kzf3cj2d0lt",
     "image": "https://s1.ticketm.net/dam/a/edd/a98ee325-a4ab-4770-a6f5-2cca5a0b9edd_ARTIST_PAGE_3_2.jpg",
-    "priceMin": null,
-    "priceMax": null,
-    "source": "ticketmaster"
-  },
-  {
-    "id": "ZG9rmIYnyZdkkv",
-    "name": "JPEGMAFIA - ‘Experimental Rap’ tour",
-    "type": "live_music",
-    "date": "2027-02-13",
-    "time": "21:00:00",
-    "venue": "Fabrique",
-    "city": "Milano",
-    "lat": 45.452124,
-    "lng": 9.252277,
-    "url": "https://www.ticketmaster.it/biglietti/jpegmafia-experimental-rap-tour-milano-13-02-2027/event/fpi7gl0lf4fn",
-    "image": "https://s1.ticketm.net/dam/a/0ad/2715f828-d867-417d-a621-9226eeed80ad_SOURCE",
     "priceMin": null,
     "priceMax": null,
     "source": "ticketmaster"
