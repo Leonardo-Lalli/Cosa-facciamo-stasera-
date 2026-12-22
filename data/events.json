@@ -448,6 +448,22 @@
     "source": "ticketmaster"
   },
   {
+    "id": "ZG9rmIYnyZd6vA",
+    "name": "ERRECI BUSTO ARSIZIO vs WASH4GREEN MONVISO VOLLEY",
+    "type": "events_venue",
+    "date": "2026-12-27",
+    "time": "17:00:00",
+    "venue": "Soevis Arena",
+    "city": "Castellanza (Varese)",
+    "lat": 45.647098,
+    "lng": 8.808889,
+    "url": "https://www.ticketmaster.it/biglietti/erreci-busto-arsizio-vs-wash4green-monviso-volley-castellanza-varese-27-12-2026/event/2hd6qyv7hjx4",
+    "image": "https://s1.ticketm.net/dam/a/bb0/7fa83245-49c9-4c82-afb7-a8cc58816bb0_RETINA_PORTRAIT_16_9.jpg",
+    "priceMin": null,
+    "priceMax": null,
+    "source": "ticketmaster"
+  },
+  {
     "id": "ZG9rmIYnyZ7AF7",
     "name": "Gran Concerto di Natale -  Blubordò – 15th Anniversary",
     "type": "live_music",
